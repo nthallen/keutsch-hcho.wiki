@@ -3,4 +3,4 @@
 ### Instrument Name
 Refer to this instrument as **Harvard FILIF** in published papers and conference abstracts. 
 
-We can use this page to spell out the instrument [operating procedures](https://github.com/nthallen/keutsch-hcho/wiki/HCHO-User-Interface) and document [Instrument History](https://github.com/nthallen/keutsch-hcho/wiki/HCHO-Instrument-History).
+The following pages spell out the instrument [operating instructions](https://github.com/nthallen/keutsch-hcho/wiki/Operating-Instructions) and document [instrument history](https://github.com/nthallen/keutsch-hcho/wiki/HCHO-Instrument-History).
