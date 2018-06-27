@@ -27,3 +27,11 @@ Please note, make sure that you're not on an HCHO spectral feature when performi
 To obtain the calibration curve for the first power meter (right before the beam enters the single-pass cell), place the Thorlabs power meter right after the first beam splitter. Then, cycle through various powers on the laser so as to obtain a table of laser powers (in mW) and readings from the power meter itself (in V). Obtaining about 10-15 different points over a wide range of laser powers is generally sufficient to obtain a good calibration curve. When performing the calibration, the Thorlabs power meter should not be moved. 
 
 Note: The calibration is only valid for a particular alignment. If the alignment ever changes, you should perform another calibration.
+
+# Zero and Cal Factor Determination
+
+Before data collection, a zero and cal factor determination should be performed. To do the zero, first pass ultra zero air from Airgas through a column filled with molecular sieves before sending the air into the instrument. It is advised that an overflow is put in place and that you flow 5000 sccm ultra zero air to prevent room air from accidentally leaking in from your overflow.
+
+For the actual cal factor determination, use the same ultra zero air that you would use for a zero to dilute the 100 sccm flow from the HCHO (600 ppbv HCHO balance N2) gas cylinder. These cylinders can be special ordered from Airgas through Harvard's Airgas contact. Please note that it takes six weeks for the cylinder to be delivered, and it costs nearly $1000-$1500, so make sure to always use small flows and to close the cylinder immediately after use to prevent costly leaks.
+
+Important: When doing a cal factor determination, flow gas from the HCHO cylinder for several hours before actually performing the calibration since it takes at least three hours for the surfaces to be passivated (such as in the gas regulator and span MFC). Please note that the span MFC is coated in Fluoropel to help prevent loss of HCHO to the surface, but this equilibration time is still required.
