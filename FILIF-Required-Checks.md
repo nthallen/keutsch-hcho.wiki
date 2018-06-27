@@ -4,6 +4,26 @@ Just as airplane pilots are required to perform a pre-flight check of their plan
 # Leak Testing
 Leak testing is the bane of any instrument operator, but it's even more important for FILIF since not only will a leak dilute your sample flow, it will also contaminate the air due to indoor air containing levels of HCHO that are generally higher than outdoor levels.
 
-Generally, spraying Swagelok fittings or any others joints with an **acetone squirt bottle** will help detect most major leaks (for years, this has been the most common method the group has used for leak detection). If the PTRs are also present in the room, please check with their operator before spraying acetone since their instruments are highly sensitive to the molecule. Under no circumstance should you be spraying water on the instrument since it takes too long to dry (acetone evaporates almost immediately).
+Generally, spraying Swagelok fittings or any others joints with an **acetone bottle** will help detect most major leaks (for years, this has been the most common method the group has used for leak detection). If the PTRs are also present in the room, please check with their operator before spraying acetone since their instruments are highly sensitive to the molecule. Under no circumstance should you be spraying water on the instrument since it takes too long to dry (acetone evaporates almost immediately).
 
 At a bare minimum, the **leak rate should be less than 5 Torr/min** and you should be able to **achieve a pressure of 2 Torr or less when the vacuum pump is pulling on the instrument** (needle valve and bypass MFC must be completely closed).
+
+# Throughput Determination
+
+The throughput through the sample single pass cell **should be greater than 90%** when measured right before the input mirror into the cell and right after the output mirror at the exit of the single pass cell. A Thorlabs power meter with the UV photodiode detector is perfect for this.
+
+# Minimizing Background Counts
+
+Back in July 2017, Singularity Black, an ultra-black carbon nanotube coating from NanoLab (Waltham, MA), was applied to all inside surfaces of both the sample and reference cells in order to minimize counts due to scattering photons. This coating easily scratches and rubs off, so **DO NOT TOUCH THE COATING** as the coating is expensive (greater than $5000). If there are minor defects, NanoLab does sell a field kit (with instructions) that can be used to repair the coating. In the event that one side of the detection cell was somehow missing the coating, your background counts would increase by at least 1-2 orders of magnitude even if your alignment was perfect.
+
+> CAUTION: DO NOT TOUCH THE CARBON NANOTUBE COATING AS IT'S EASY TO REMOVE AND IS EXPENSIVE!
+
+The background counts can be minimized by using the two mirrors immediately preceding the single-pass cells to align the beam down the center of both cells. I would recommend having a plot in QNX of the raw counts from the single-pass cells to visually see if a slight adjustment in one of the turning screws actually lowers background counts.
+
+Please note, make sure that you're not on an HCHO spectral feature when performing this check and that your power is relatively constant. In theory, if the laser stayed at exactly the same position, then this wouldn't be an issue when minimizing counts. In practice, the laser does tend to jump around a bit in terms of wavelength, enough so that it would be difficult to see if a lowering in counts is due to better alignment rather than the laser simply moving off the HCHO spectral line.
+
+# Power Meter Calibration
+
+To obtain the calibration curve for the first power meter (right before the beam enters the single-pass cell), place the Thorlabs power meter right after the first beam splitter. Then, cycle through various powers on the laser so as to obtain a table of laser powers (in mW) and readings from the power meter itself (in V). Obtaining about 10-15 different points over a wide range of laser powers is generally sufficient to obtain a good calibration curve. When performing the calibration, the Thorlabs power meter should not be moved. 
+
+Note: The calibration is only valid for a particular alignment. If the alignment ever changes, you should perform another calibration.
