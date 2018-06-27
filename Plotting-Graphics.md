@@ -10,7 +10,16 @@ During instrument operation, I personally have found two windows of graphics the
 
 2. The second graphics window contains three separate plots that each have their own pane. I generally have plotted the reference PMT signal (_BCtr\_0_) on the top pane, the input power meter signal (_LasIn\_mW_) on the middle pane, and the sample cell PMT signal (_BCtr\_1_) on the bottom pane.
 
-# Other useful comments
+# FAQs
 
-[Mention changing line color, rate of graphics update, autoscaling, the fact that there's no numbering on the axes, and verify above variables]
+**Q1: Can tick marks or labels be placed on the x or y-axes?**
 
+A1: At the present time, this feature is sadly not available in QNX. As a rough guide, you can get the maximum and minimum x or y values by going to the _PhRTG Console_ window and clicking on the _X_ or _Y_ tabs.
+
+**Q2: Can the speed at which the x-axis moves be sped up or slowed down?**
+
+A2: Yes, click on the plot you want to change and go to the _X_ tab located in the _PhRTG Console_ window. Then, change the number next to the _Trend_ option to either speed up (lower numbers) or slow down (higher numbers) the x-axis. 
+
+**Q3: Can I change the line color from blue so that it's easier to see on my monitor?**
+
+A3: Yes, click on the plot you want to change color and go to the _Line_ tab located in the _PhRTG Console_ window. Green and white are generally easier to see than the default blue color. 
