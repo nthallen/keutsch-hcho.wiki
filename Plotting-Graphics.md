@@ -8,7 +8,7 @@ During instrument operation, I personally have found two windows of graphics the
 
 1. The first graphics window contains power-normalized scans, which is useful to see quickly at a glance the positioning of the online and offline positions. The variables constitute this window are _ScanNorm0_ and _ScanNorm1_.
 
-2. The second graphics window contains three separate plots that each have their own pane. I generally have plotted the reference PMT signal (_BCtr0_) on the top pane, the input power meter signal (_LasPwrIn_) on the middle pane, and the sample cell PMT signal (_BCtr1_) on the bottom pane.
+2. The second graphics window contains three separate plots that each have their own pane. I generally have plotted the reference PMT signal (_BCtr\_0_) on the top pane, the input power meter signal (_LasIn\_mW_) on the middle pane, and the sample cell PMT signal (_BCtr\_1_) on the bottom pane.
 
 # Other useful comments
 
