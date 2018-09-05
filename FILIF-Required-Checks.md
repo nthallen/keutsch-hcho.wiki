@@ -12,6 +12,8 @@ At a bare minimum, the **leak rate should be less than 5 Torr/min** and you shou
 
 The throughput through the sample single pass cell **should be greater than 90%** when measured right before the input mirror into the cell and right after the output mirror at the exit of the single pass cell. A Thorlabs power meter with the UV photodiode detector is perfect for this.
 
+The beam shape/quality of the laser should be checked if the throughput isn't as desired. It should have a bright maximum in the center and then slowly fade as one leaves the center. Using a yellow Post-it note should help with viewing the beam shape.
+
 # Minimizing Background Counts
 
 Back in July 2017, Singularity Black, an ultra-black carbon nanotube coating from NanoLab (Waltham, MA), was applied to all inside surfaces of both the sample and reference cells in order to minimize counts due to scattering photons. This coating easily scratches and rubs off, so **DO NOT TOUCH THE COATING** as the coating is expensive (greater than $5000). If there are minor defects, NanoLab does sell a field kit (with instructions) that can be used to repair the coating. In the event that one side of the detection cell was somehow missing the coating, your background counts would increase by at least 1-2 orders of magnitude even if your alignment was perfect.
