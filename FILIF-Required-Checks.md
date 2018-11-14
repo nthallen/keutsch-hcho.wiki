@@ -1,5 +1,5 @@
 # Purpose
-Just as airplane pilots are required to perform a pre-flight check of their plane before take-off, so to must you perform instrument checks before collecting data with Harvard FILIF. Following these steps will help to ensure that your collected data is trustworthy.
+Perform these instrument checks periodically on FILIF to ensure data is trustworthy. These checks should definitely be performed after the instrument is moved to a new location or field site.
 
 # Leak Testing
 Leak testing is the bane of any instrument operator, but it's even more important for FILIF since not only will a leak dilute your sample flow, it will also contaminate the air due to indoor air containing levels of HCHO that are generally higher than outdoor levels.
