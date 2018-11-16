@@ -2,8 +2,8 @@
 
 | Part Number | Vendor | Item Description |
 |-------------|--------------|----------------|
-| 89895K764   | McMaster-Carr  | 304 Stainless Steel Tubing, 7/8" OD, 0.049" Wall Thickness      |
-| 9446T342    | McMaster-Carr  | Porous Stainless Steel Disc, 1" Diameter, 1/16" Thickness, Removes particles up to 5 microns       |
+| 89895K764   | McMaster  | 304 Stainless Steel Tubing, 7/8" OD, 0.049" Wall Thickness      |
+| 9446T342    | McMaster  | Porous Stainless Steel Disc, 1" Diameter, 1/16" Thickness, Removes particles up to 5 microns       |
 |- | DAP | Weldwood Plastic Resin Glue: Powdered, urea-formaldehyde wood glue|
 
 ## Assembly Instructions
