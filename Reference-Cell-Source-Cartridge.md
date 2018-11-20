@@ -8,6 +8,4 @@
 
 ## Assembly Instructions
 
-To create the source cartridge, cut the stainless steel tubing to a 1-1/8" long segment. The porous stainless steel discs fit into the ends of the tubing. Powdered Weldwood glue is then added into the cartridge before it's capped by the porous stainless steel discs. Do not add water to the Weldwood glue!
-
-
+Cut the stainless steel tubing to a 1-1/8" long segment. Powdered Weldwood glue is then added into the cartridge before it's capped by the porous stainless steel discs. The porous discs should fit securely into the ends of the tubing. Do not add water to the Weldwood glue!
