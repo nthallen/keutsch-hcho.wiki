@@ -1,5 +1,5 @@
 ### Manual
-[Precheck](https://github.com/nthallen/keutsch-hcho/wiki/FILIF-Required-Checks)
+[Precheck](https://github.com/nthallen/keutsch-hcho/wiki/FILIF-Precheck)
 
 ### Specs
 
