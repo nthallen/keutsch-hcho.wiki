@@ -1,5 +1,5 @@
 ### Manual
-This sidebar contains details about running Harvard FILIF and working up the associated data
+This sidebar contains details about running Harvard FILIF and working up the collected data
 
 ### Specs
 
