@@ -1,10 +1,13 @@
+## Source Versioning
+Whenever changing code either on the instrument computer or on the Windows laptop, always ensure that you are editing the most recent version of the code from GitHub and that you add and commit your changes back to GitHub as soon as you're done with your edits. Use the command `git pull` to download files from GitHub, `git status` to show which files on your local machine that have not been added or committed to git, and `git push` for uploading changes to GitHub. Norton will need to add you as a contributor on GitHub for you to push changes.
+
 ## Compiling Source Code
 
-1. Navigate to src/TM
-2. Type 'git pull'
-3. Type 'make clean'
-4. Type 'make'
-5. Type 'distribute'
+1. Navigate to the src/TM directory
+2. Type `git pull`
+3. Type `make clean`
+4. Type `make`
+5. Type `distribute`
 
 ## Changing Cal Factor Definition
 
