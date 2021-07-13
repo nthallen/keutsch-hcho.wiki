@@ -9,6 +9,7 @@ This sidebar contains details about running Harvard FILIF and working up the col
 ### Collecting Data
 
 ### Data Workup
+[Matlab Workup Script](https://github.com/nthallen/keutsch-hcho/wiki/Matlab-Workup-Script)
 
 ### Appendices
 [Algo Source Code](https://github.com/nthallen/keutsch-hcho/wiki/Algo-Source-Code)
