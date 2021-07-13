@@ -16,4 +16,6 @@ The QNX algorithms that control all aspects of Harvard FILIF can be accessed via
 
 (4) The default directory with a new terminal open is your home directory on the network (i.e., /home/USERNAME/). You will need to back up two directory levels (`cd ../..`) and navigate to the **hcho** directory by typing `cd /home/hcho/`
 
-(5) Type `./doit` in order to start the HCHO instrument algorithms. They will only load if the electronics box is powered on and you're connected to the same network as the instrument.
+(5) Type `./doit` in order to start the HCHO instrument algorithms and display graphical elements (type `./doit -sa` if you don't want graphics and for the interface to load in one terminal window). The interface only loads if the electronics box is powered on and you're connected to the same network as the instrument.
+
+> Pro Tip: Since moving the mouse cursor around the screen is sketchy when accessing QNX over TeamViewer or Chrome Remote Desktop, you are encouraged to type `./doit -sa` since it doesn't require a mouse cursor to move the windows around (since only one window loads). If you are troubleshooting FILIF or setting FILIF up in a new location, then having the graphics load is great for troubleshooting purposes. In that case, simply type `./doit`. 
