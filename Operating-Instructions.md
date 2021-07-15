@@ -20,7 +20,7 @@ The QNX algorithms that control all aspects of Harvard FILIF can be accessed via
 
 > Pro Tip: Since moving the mouse cursor around the screen is sketchy when accessing QNX over TeamViewer or Chrome Remote Desktop, you are encouraged to type `./doit -sa` since it doesn't require a mouse cursor to move the windows around (since only one window loads). If you are troubleshooting FILIF or setting FILIF up in a new location, then having the graphics load is great for troubleshooting purposes. In that case, simply type `./doit`. 
 
-> Navigating windows with `./doit -sa`: The keystroke to use when wishing to navigate between windows in non-graphical mode is 'CTRL-A-n' to go forward and 'CTRL-A-p' to go back.
+> Navigating between windows with `./doit -sa`: The keystroke to use when wishing to navigate between windows in non-graphical mode is 'CTRL-A-n' to go forward and 'CTRL-A-p' to go back.
 
 # Quick Start: Data Collection
 
