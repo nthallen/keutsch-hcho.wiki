@@ -16,7 +16,7 @@ Whenever the main workup script is run completely, it outputs a Matlab .mat file
 
 You can then load the _FILIF_ProcessedHCHO.mat_ output into whatever other script you're using to analyze data from a particular field campaign or lab study.
 
-## Backwards Compatability
+## Backwards Compatibility
 
 It might become necessary to add additional functionality to the main workup script as the instrument continues to be worked on and upgraded.
 
