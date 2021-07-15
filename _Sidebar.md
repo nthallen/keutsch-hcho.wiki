@@ -3,12 +3,10 @@ This sidebar contains details about running Harvard FILIF and working up the col
 
 ### Specs
 
-### Startup
+### Startup and Data Collection
 [Precheck](https://github.com/nthallen/keutsch-hcho/wiki/FILIF-Precheck)
 
 [Operating Instructions](https://github.com/nthallen/keutsch-hcho/wiki/Operating-Instructions)
-
-### Collecting Data
 
 ### Data Workup
 [Matlab Workup Script](https://github.com/nthallen/keutsch-hcho/wiki/Matlab-Workup-Script)
