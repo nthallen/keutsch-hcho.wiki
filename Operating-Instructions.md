@@ -20,6 +20,8 @@ The QNX algorithms that control all aspects of Harvard FILIF can be accessed via
 
 > Pro Tip: Since moving the mouse cursor around the screen is sketchy when accessing QNX over TeamViewer or Chrome Remote Desktop, you are encouraged to type `./doit -sa` since it doesn't require a mouse cursor to move the windows around (since only one window loads). If you are troubleshooting FILIF or setting FILIF up in a new location, then having the graphics load is great for troubleshooting purposes. In that case, simply type `./doit`. 
 
+> Navigating windows with `./doit -sa`: The keystroke to use when wishing to navigate between windows in non-graphical mode is 'CTRL-A-n' to go forward and 'CTRL-A-p' to go back.
+
 # Quick Start: Data Collection
 
 Assuming that all electronics and the laser are powered up and the pump is running, the following commands should be issued to start data collection. This command sequence also assumes that the scan range is already defined (such as scan start, scan stop, and step size) as well as the offline position relative to online (offline delta), the dither step, and the number of points collected at the online and offline position.
