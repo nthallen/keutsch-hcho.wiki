@@ -1,4 +1,4 @@
-This page will describe what any non-obvious commands do.
+This page describes some of the built-in commands that can be used to change data collection and other settings. 
 
 ## Selecting Inter-scan Period
 The period between scans is controlled by the algorithm, and there are 4 different controlling states. These states can be started with the commands:
