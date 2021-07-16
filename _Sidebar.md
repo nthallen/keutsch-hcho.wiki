@@ -16,6 +16,8 @@ This sidebar contains details about running Harvard FILIF and working up the col
 
 [Algo Source Code](https://github.com/nthallen/keutsch-hcho/wiki/Algo-Source-Code)
 
+[Creating Algos](https://github.com/nthallen/keutsch-hcho/wiki/Creating-Algos)
+
 [Reference Cell Cartridge](https://github.com/nthallen/keutsch-hcho/wiki/Reference-Cell-Source-Cartridge)
 
 [Graphics in QNX](https://github.com/nthallen/keutsch-hcho/wiki/QNX-Graphics)
