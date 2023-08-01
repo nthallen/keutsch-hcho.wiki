@@ -7,6 +7,8 @@ This sidebar contains details about running Harvard FILIF and working up the col
 ### Startup and Data Collection
 [Setup Instructions](https://github.com/nthallen/keutsch-hcho/wiki/Setup-Instructions)
 
+[Powering On](https://github.com/nthallen/keutsch-hcho/wiki/Powering-On)
+
 [Precheck](https://github.com/nthallen/keutsch-hcho/wiki/FILIF-Precheck)
 
 [Operating Instructions](https://github.com/nthallen/keutsch-hcho/wiki/Operating-Instructions)
