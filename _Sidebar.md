@@ -9,9 +9,9 @@ This sidebar contains details about running Harvard FILIF and working up the col
 
 [Powering On](https://github.com/nthallen/keutsch-hcho/wiki/Powering-On)
 
-[Precheck](https://github.com/nthallen/keutsch-hcho/wiki/FILIF-Precheck)
-
 [Operating Instructions](https://github.com/nthallen/keutsch-hcho/wiki/Operating-Instructions)
+
+[Precheck](https://github.com/nthallen/keutsch-hcho/wiki/FILIF-Precheck)
 
 ### Data Workup
 [Matlab Workup Script](https://github.com/nthallen/keutsch-hcho/wiki/Matlab-Workup-Script)
