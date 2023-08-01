@@ -8,7 +8,7 @@ The Laser Plate is packed separate from FILIF within a Pelican Storm Case.
 
 The Laser Plate includes the (1) Eagleyard DFB laser mounted in the (2) Thorlabs laser driver. It is fiber coupled to the (3) Innolume SOA, which is driven by output from the (4) Boston Electronics pulser. The pulsed output is then fiber coupled for input to the Thorlabs Fiber amplifier.
 
-[Laser Plate]
+![LaserPlate](https://github.com/nthallen/keutsch-hcho/assets/40208639/43ab1308-fb8f-4547-b8ce-70fd90fca7d4)
 
 It should carefully unpacked and mounted on the black tray on the FILIF instrument rack. The necessary hardware is on the tray.
 
