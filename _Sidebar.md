@@ -2,6 +2,7 @@
 This sidebar contains details about running Harvard FILIF and working up the collected data
 
 ### Specs
+[FILIF](https://github.com/nthallen/keutsch-hcho/wiki)
 
 ### Startup and Data Collection
 [Setup Instructions](https://github.com/nthallen/keutsch-hcho/wiki/Setup-Instructions)
