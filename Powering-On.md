@@ -9,4 +9,4 @@ When connecting FILIF to power:
 > NOTE: When ready to turn the laser on, use the touch screen on the front of the controller to turn on the laser TEC and laser
 6. Turn on the Fiber Amp
 
-Proceed to [Operating Instructions]
+Proceed to [Operating Instructions](https://github.com/nthallen/keutsch-hcho/wiki/Operating-Instructions)
