@@ -7,7 +7,7 @@ Should this guide be useful for your research in any way, please cite it!
 
 Author Contributions: Norton Allen wrote the QNX code that runs FILIF and Josh Shutter wrote the Matlab workup scripts and associated wiki for running the instrument
 
-The following pages spell out the instrument [setup instructions], [operating instructions](https://github.com/nthallen/keutsch-hcho/wiki/Operating-Instructions) and document [instrument history](https://github.com/nthallen/keutsch-hcho/wiki/HCHO-Instrument-History).
+The following pages spell out the instrument [setup instructions]https://github.com/nthallen/keutsch-hcho/wiki/Setup-Instructions, [operating instructions](https://github.com/nthallen/keutsch-hcho/wiki/Operating-Instructions) and document [instrument history](https://github.com/nthallen/keutsch-hcho/wiki/HCHO-Instrument-History).
 
 ### Literature Citations
 Please cite the following articles when using Harvard FILIF:
