@@ -12,13 +12,19 @@ The QNX algorithms that control all aspects of Harvard FILIF can be accessed via
 
 (2) Open the virtual machine (VM) located in Documents >> Virtual Machines called **QNX**.
 
+![VMWare](https://github.com/nthallen/keutsch-hcho/assets/40208639/5d26eabf-12ac-4da3-a7de-537aede9534e)
+
 (3) Power up the VM, wait for it to boot and then login with your QNX credentials provided by Norton Allen
+
+![QNX](https://github.com/nthallen/keutsch-hcho/assets/40208639/a77f7541-5076-41ec-9508-4971148f0829)
 
 (4) In the QNX window, right-click with your mouse on the Desktop and select **Terminal** from the drop-down menu.
 
 (5) The default directory with a new terminal open is your home directory on the network (i.e., /home/USERNAME/). You will need to back up two directory levels (`cd ../..`) and navigate to the **hcho** directory by typing `cd /home/hcho/`
 
 (6) Type `./doit` in order to start the HCHO instrument algorithms and display graphical elements (type `./doit -sa` if you don't want graphics and for the interface to load in one terminal window; see below Pro Tip). The interface only loads if the electronics box is powered on and you're connected to the same network as the instrument.
+
+![doit](https://github.com/nthallen/keutsch-hcho/assets/40208639/98902414-ba10-434a-b905-ccef49c7365b)
 
 > Pro Tip: Since moving the mouse cursor around the screen is sketchy when accessing QNX over TeamViewer or Chrome Remote Desktop, you are encouraged to type `./doit -sa` since it doesn't require a mouse cursor to move the windows around (since only one window loads). If you are troubleshooting FILIF or setting FILIF up in a new location, then having the graphics load is great for troubleshooting purposes. In that case, simply type `./doit`. 
 
