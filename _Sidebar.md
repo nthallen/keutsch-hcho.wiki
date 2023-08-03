@@ -14,23 +14,23 @@ This sidebar contains details about running Harvard FILIF and working up the col
 [Operating Instructions](https://github.com/nthallen/keutsch-hcho/wiki/Operating-Instructions)
 
 ### Precheck
-> [Purpose](https://github.com/nthallen/keutsch-hcho/wiki/FILIF-Precheck#Purpose)
+[Purpose](https://github.com/nthallen/keutsch-hcho/wiki/FILIF-Precheck#Purpose)
 
-> [Leak Testing](https://github.com/nthallen/keutsch-hcho/wiki/FILIF-Precheck#Leak-Testing)
+[Leak Testing](https://github.com/nthallen/keutsch-hcho/wiki/FILIF-Precheck#Leak-Testing)
 
-> [Throughput Determination](https://github.com/nthallen/keutsch-hcho/wiki/FILIF-Precheck#throughput-determination)
+[Throughput Determination](https://github.com/nthallen/keutsch-hcho/wiki/FILIF-Precheck#throughput-determination)
 
-> [Minimizing Background Counts](https://github.com/nthallen/keutsch-hcho/wiki/FILIF-Precheck#minimizing-background-counts)
+[Minimizing Background Counts](https://github.com/nthallen/keutsch-hcho/wiki/FILIF-Precheck#minimizing-background-counts)
 
-> [Power Meter Calibration](https://github.com/nthallen/keutsch-hcho/wiki/FILIF-Precheck#power-meter-calibration)
+[Power Meter Calibration](https://github.com/nthallen/keutsch-hcho/wiki/FILIF-Precheck#power-meter-calibration)
 
-> [Zero & Cal Factor Determination](https://github.com/nthallen/keutsch-hcho/wiki/FILIF-Precheck#zero-and-cal-factor-determination)
+[Zero & Cal Factor Determination](https://github.com/nthallen/keutsch-hcho/wiki/FILIF-Precheck#zero-and-cal-factor-determination)
 
-> [Calibration Commands & Recent History](https://github.com/nthallen/keutsch-hcho/wiki/Calibration-Commands-and-Recent-History)
+[Calibration Commands & Recent History](https://github.com/nthallen/keutsch-hcho/wiki/Calibration-Commands-and-Recent-History)
 
-> [Sample Calibration](https://github.com/nthallen/keutsch-hcho/wiki/FILIF-Precheck#sample-calibration-run---operator-commands-highlighted)
+[Sample Calibration](https://github.com/nthallen/keutsch-hcho/wiki/FILIF-Precheck#sample-calibration-run---operator-commands-highlighted)
 
-> [Calibration Record](https://github.com/nthallen/keutsch-hcho/wiki/FILIF-Precheck#record-of-recent-calibrations)
+[Calibration Record](https://github.com/nthallen/keutsch-hcho/wiki/FILIF-Precheck#record-of-recent-calibrations)
 
 ### Data Workup
 [Matlab Workup Script](https://github.com/nthallen/keutsch-hcho/wiki/Matlab-Workup-Script)
