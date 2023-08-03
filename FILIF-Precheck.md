@@ -42,7 +42,7 @@ Important: When doing a cal factor determination, flow gas from the HCHO cylinde
 
 # Sample Calibration Run - Operator Commands Highlighted
 
-![Sample Calibration Commands](https://github.com/nthallen/keutsch-hcho/assets/40208639/f25b04cd-2918-4eb1-b54b-dfb5ecfac28f)
+![Sample Calibration Commands](https://github.com/nthallen/keutsch-hcho/assets/40208639/d88f5ddb-6a75-4f5d-a38f-7cda8df3f6a1))
 
 # Record of Recent Calibrations
 
