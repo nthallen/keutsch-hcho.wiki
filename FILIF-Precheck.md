@@ -39,3 +39,11 @@ Before data collection, a zero and cal factor determination should be performed.
 For the actual cal factor determination, use the same ultra zero air that you would use for a zero to dilute the 100 sccm flow from the HCHO (600 ppbv HCHO balance N2) gas cylinder. These cylinders can be special ordered from Airgas through Harvard's Airgas contact. Please note that it takes six weeks for the cylinder to be delivered, and it costs nearly $1000-$1500, so make sure to always use small flows and to close the cylinder immediately after use to prevent costly leaks.
 
 Important: When doing a cal factor determination, flow gas from the HCHO cylinder for several hours before actually performing the calibration since it takes at least three hours for the surfaces to be passivated (such as in the gas regulator and span MFC). Please note that the span MFC is coated in Fluoropel to help prevent loss of HCHO to the surface, but this equilibration time is still required.
+
+# Sample Calibration Run - Operator Commands Highlighted
+
+![Sample Calibration Commands](https://github.com/nthallen/keutsch-hcho/assets/40208639/f25b04cd-2918-4eb1-b54b-dfb5ecfac28f)
+
+# Record of Recent Calibrations
+
+![Calibration History](https://github.com/nthallen/keutsch-hcho/assets/40208639/5dd8c2c2-20e6-487b-9040-9d3c846a8fcb)
