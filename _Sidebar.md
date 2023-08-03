@@ -13,10 +13,15 @@ This sidebar contains details about running Harvard FILIF and working up the col
 
 [Operating Instructions](https://github.com/nthallen/keutsch-hcho/wiki/Operating-Instructions)
 
-[Precheck](https://github.com/nthallen/keutsch-hcho/wiki/FILIF-Precheck)
-> [Leak Testing](https://github.com/nthallen/keutsch-hcho/wiki/Leak-Testing)
+### [Precheck]
+> [Precheck](https://github.com/nthallen/keutsch-hcho/wiki/FILIF-Precheck#Purpose)
+
+> [Leak Testing](https://github.com/nthallen/keutsch-hcho/wiki/FILIF-Precheck#Leak-Testing)
+
+> [Throughput Determination](https://github.com/nthallen/keutsch-hcho/wiki/FILIF-Precheck#throughput-determination)
 
 > [Calibration Commands & Recent History](https://github.com/nthallen/keutsch-hcho/wiki/Calibration-Commands-and-Recent-History)
+
 
 ### Data Workup
 [Matlab Workup Script](https://github.com/nthallen/keutsch-hcho/wiki/Matlab-Workup-Script)
