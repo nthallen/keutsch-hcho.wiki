@@ -28,6 +28,9 @@ This sidebar contains details about running Harvard FILIF and working up the col
 
 > [Calibration Commands & Recent History](https://github.com/nthallen/keutsch-hcho/wiki/Calibration-Commands-and-Recent-History)
 
+> [Sample Calibration](https://github.com/nthallen/keutsch-hcho/wiki/FILIF-Precheck#sample-calibration-run---operator-commands-highlighted)
+
+> [Calibration Record]
 
 ### Data Workup
 [Matlab Workup Script](https://github.com/nthallen/keutsch-hcho/wiki/Matlab-Workup-Script)
