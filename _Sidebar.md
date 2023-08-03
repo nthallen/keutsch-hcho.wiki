@@ -22,7 +22,7 @@ This sidebar contains details about running Harvard FILIF and working up the col
 
 > [Minimizing Background Counts](https://github.com/nthallen/keutsch-hcho/wiki/FILIF-Precheck#minimizing-background-counts)
 
-> [Power Meter Calibration](https://github.com/nthallen/keutsch-hcho/wiki/FILIF-Precheck#throughput-determination)
+> [Power Meter Calibration](https://github.com/nthallen/keutsch-hcho/wiki/FILIF-Precheck#power-meter-calibration)
 
 > [Calibration Commands & Recent History](https://github.com/nthallen/keutsch-hcho/wiki/Calibration-Commands-and-Recent-History)
 
