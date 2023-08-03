@@ -13,8 +13,8 @@ This sidebar contains details about running Harvard FILIF and working up the col
 
 [Operating Instructions](https://github.com/nthallen/keutsch-hcho/wiki/Operating-Instructions)
 
-### [Precheck]
-> [Precheck](https://github.com/nthallen/keutsch-hcho/wiki/FILIF-Precheck#Purpose)
+### Precheck
+> [Purpose](https://github.com/nthallen/keutsch-hcho/wiki/FILIF-Precheck#Purpose)
 
 > [Leak Testing](https://github.com/nthallen/keutsch-hcho/wiki/FILIF-Precheck#Leak-Testing)
 
