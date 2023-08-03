@@ -30,7 +30,7 @@ This sidebar contains details about running Harvard FILIF and working up the col
 
 > [Sample Calibration](https://github.com/nthallen/keutsch-hcho/wiki/FILIF-Precheck#sample-calibration-run---operator-commands-highlighted)
 
-> [Calibration Record]
+> [Calibration Record](https://github.com/nthallen/keutsch-hcho/wiki/FILIF-Precheck#record-of-recent-calibrations)
 
 ### Data Workup
 [Matlab Workup Script](https://github.com/nthallen/keutsch-hcho/wiki/Matlab-Workup-Script)
