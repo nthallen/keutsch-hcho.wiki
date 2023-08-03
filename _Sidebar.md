@@ -24,6 +24,8 @@ This sidebar contains details about running Harvard FILIF and working up the col
 
 > [Power Meter Calibration](https://github.com/nthallen/keutsch-hcho/wiki/FILIF-Precheck#power-meter-calibration)
 
+> [Zero & Cal Factor Determination](https://github.com/nthallen/keutsch-hcho/wiki/FILIF-Precheck#zero-and-cal-factor-determination)
+
 > [Calibration Commands & Recent History](https://github.com/nthallen/keutsch-hcho/wiki/Calibration-Commands-and-Recent-History)
 
 
