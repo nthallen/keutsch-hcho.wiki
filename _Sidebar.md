@@ -30,8 +30,6 @@ This sidebar contains details about running Harvard FILIF and working up the col
 
 [Zero & Cal Factor Determination](https://github.com/nthallen/keutsch-hcho/wiki/FILIF-Precheck#zero-and-cal-factor-determination)
 
-[Calibration Commands & Recent History](https://github.com/nthallen/keutsch-hcho/wiki/Calibration-Commands-and-Recent-History)
-
 [Sample Calibration](https://github.com/nthallen/keutsch-hcho/wiki/FILIF-Precheck#sample-calibration-run---operator-commands-highlighted)
 
 [Recent Calibration Record](https://github.com/nthallen/keutsch-hcho/wiki/FILIF-Precheck#record-of-recent-calibrations)
