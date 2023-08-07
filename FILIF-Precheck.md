@@ -42,7 +42,7 @@ To obtain the calibration curve for the first power meter (right before the beam
 
 ![image](https://github.com/nthallen/keutsch-hcho/assets/40208639/05134a99-ff46-493d-9b92-67ca297430ad)
 
-# Record of Recent Power Meter Calibration
+# Recent Power Meter Calibration
 
 ![image](https://github.com/nthallen/keutsch-hcho/assets/40208639/0e8dd4e9-aa15-4efc-9093-c1e4e7f0430d)
 
