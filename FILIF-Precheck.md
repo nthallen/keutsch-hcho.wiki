@@ -42,6 +42,10 @@ To obtain the calibration curve for the first power meter (right before the beam
 
 ![image](https://github.com/nthallen/keutsch-hcho/assets/40208639/05134a99-ff46-493d-9b92-67ca297430ad)
 
+# Record of Recent Power Meter Calibration
+
+![image](https://github.com/nthallen/keutsch-hcho/assets/40208639/0e8dd4e9-aa15-4efc-9093-c1e4e7f0430d)
+
 # Zero and Cal Factor Determination
 
 Before data collection, a zero and cal factor determination should be performed. To do the zero, first pass ultra zero air from Airgas through a column filled with molecular sieves before sending the air into the instrument. It is advised that an overflow is put in place and that you flow 5000 sccm ultra zero air to prevent room air from accidentally leaking in from your overflow.
