@@ -36,7 +36,7 @@ Please note, make sure that you're not on an HCHO spectral feature when performi
 
 To obtain the calibration curve for the first power meter (right before the beam enters the single-pass cell), place the Thorlabs power meter right after the first beam splitter. Then, cycle through various powers on the laser so as to obtain a table of laser powers (in mW) and readings from the power meter itself (in Volts; monitor TS1_T in QNX). Obtaining about 10-15 different points over a wide range of laser powers is generally sufficient to obtain a good calibration curve. When performing the calibration, the Thorlabs power meter should not be moved. Before proceeding with any mixing ratio calibrations, input the results of the power meter calibration in `TS.tmc` following the directions [here](https://github.com/nthallen/keutsch-hcho/wiki/Algo-Source-Code#changing-power-meter-calibration-curve). 
 
-**Note: The calibration is only valid for a particular alignment. If the alignment ever changes, you should perform another calibration**
+**Note: The calibration is only valid for a particular alignment. If the alignment ever changes, you should perform another calibration.**
 
 # Sample Power Meter Calibration - Operator Commands Highlighted
 
