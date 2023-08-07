@@ -24,9 +24,9 @@ This sidebar contains details about running Harvard FILIF and working up the col
 
 [Power Meter Calibration](https://github.com/nthallen/keutsch-hcho/wiki/FILIF-Precheck#power-meter-calibration)
 
-[Sample Power Meter Calibration](https://github.com/nthallen/keutsch-hcho/wiki/FILIF-Precheck#sample-power-meter-calibration---operator-commands-highlighted)
+[Sample PM Calibration](https://github.com/nthallen/keutsch-hcho/wiki/FILIF-Precheck#sample-power-meter-calibration---operator-commands-highlighted)
 
-[Recent PM Calibration]
+[Recent PM Calibration](https://github.com/nthallen/keutsch-hcho/wiki/FILIF-Precheck#recent-power-meter-calibration)
 
 [Zero & Cal Factor Determination](https://github.com/nthallen/keutsch-hcho/wiki/FILIF-Precheck#zero-and-cal-factor-determination)
 
