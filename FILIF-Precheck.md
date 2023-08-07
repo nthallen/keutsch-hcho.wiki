@@ -12,11 +12,11 @@ At a bare minimum, the **leak rate should be less than 5 Torr/min** and you shou
 
 The throughput through the sample single pass cell **should be greater than 90%** when measured right before the input mirror into the cell and right after the output mirror at the exit of the single pass cell. A Thorlabs power meter with the UV photodiode detector is perfect for this.
 
-Sample Throughput Test from **July 19, 2023**
+**Sample Throughput Test from July 19, 2023**
 
-Laser Setpoint @200, Sytax: ``laser set setpoint 200
+Laser Setpoint @200, Syntax: `laser set setpoint 200`
 
-NOTE: I positioned PM upstream between the beam splitter and the turning mirror into the cell. Downstream, I removed the beam splitter and placed the the PM just after the cell.
+NOTE: Upstream, I positioned the PM between the beam splitter and the turning mirror into the cell. Downstream, I removed the beam splitter and placed the PM just after the cell.
 
 > In: 2.09   Out: 1.85   ==>   89%
 
