@@ -5,7 +5,7 @@ Refer to this instrument as **Harvard FILIF** in published papers and conference
 
 Should this guide be useful for your research in any way, please cite it! 
 
-Author Contributions: Norton Allen wrote the QNX code that runs FILIF and Josh Shutter wrote the Matlab workup scripts and associated wiki for running the instrument
+Author Contributions: Norton Allen wrote the QNX code that ran FILIF up until 2024 and the Monarch code that runs it since. Josh Shutter wrote the Matlab workup scripts and associated wiki for running the instrument. Jessica Smith has made additional updates as things change.
 
 The following pages spell out the instrument [setup instructions](https://github.com/nthallen/keutsch-hcho/wiki/Setup-Instructions), [powering on](https://github.com/nthallen/keutsch-hcho/wiki/Powering-On), [operating instructions](https://github.com/nthallen/keutsch-hcho/wiki/Operating-Instructions) and document [instrument history](https://github.com/nthallen/keutsch-hcho/wiki/HCHO-Instrument-History).
 
