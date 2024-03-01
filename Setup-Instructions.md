@@ -10,13 +10,13 @@ The Laser Plate includes the (1) Eagleyard DFB laser mounted in the (2) Thorlabs
 
 ![Laser Plate in Tray](https://github.com/nthallen/keutsch-hcho/assets/40208639/b46c079a-adb3-4e91-a66e-d6fd68e6584d)
 
-It should carefully unpacked and mounted on the black tray on the FILIF instrument rack. The necessary hardware is on the tray.
+It should carefully unpacked and mounted on the black tray on the FILIF instrument rack. It can be secured in place with hardware (optional).
 
 **> NOTE: The tray may be secured for transit with cable ties. These will need to be removed before the tray can be extended.**
 
 **2. The Fiber Amplifier**
 
-Once the Laser Plate is secure, the Thorlabs Fiber Amp should be placed in the rear of the tray. The black foam has cutouts to guide positioning.
+Once the Laser Plate is in position, the Thorlabs Fiber Amp should be placed in the rear of the tray. The black foam has cutouts to guide positioning.
 
 At this point the thick blue fiber from the Laser Plate can be connected to the input of the Fiber Amp.
 
@@ -43,10 +43,10 @@ Plug in the pulser SMA cable (black). It goes to the outermost SMA location, i.e
 
 **5. HCP Bulk Mixer**
 
-To connect between the Fiber Amp output and the Bulk Mixer, it is necessary to remove the top cover of the instrument. 
+To connect the thin blue fiber from the Thorlabs Fiber Amp output and the Bulk Mixer, it is necessary to remove the top cover of the instrument. 
 
-Unscrew the cover and lift it directly up and off. 
-Carefully untape the thin blue fiber from the instrument plate. Remove tape to free enough of the fiber to comfortably reach the Fiber Amp. 
+Unscrew the cover and lift it directly up and off. This is best done with two people.
+Carefully untape the thin blue fiber from the instrument plate. Remove tape to free enough of the fiber to comfortably drop down and reach the Fiber Amp. 
 
 **> NOTE: The output fiber is keyed.**
 
