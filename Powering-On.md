@@ -19,7 +19,7 @@ NOTE: The UPS will sound an alarm because the battery is dead. Do your best to i
 
 NOTE: The computer can take several minutes to boot, so be REALLY patient.
 
-6. Now you are ready to login and find the CH2O IP address following the remainder of Norton's configuration instructions
+7. Now you are ready to login and find the CH2O IP address following the remainder of Norton's configuration instructions
 
 Powering Up & Running the Algo:
 1. Ensure that the pump and UPS (uninterruptible power supply) are on separate circuits
