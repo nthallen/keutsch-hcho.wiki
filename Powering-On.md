@@ -3,13 +3,13 @@ When connecting FILIF to power for the first time the goal is to establish commu
 1. Setup Chrome Remote Desktop on the HCHO GSE
 
 
-It might just come up online. 
+     It might just come up online. 
 * If not: Go to Chrome Remote Desktop 
 * Select 'Access my computer'
 * Log in as keutschgroupharvard
 
 
-Does HCHO GSE show up as being online? 
+     Does HCHO GSE show up as being online? 
 * If not, scroll down to 'This device' and follow instructions
 2. Setup keyboard and display to discover CH2O FILIF IP address
 
