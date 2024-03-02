@@ -1,6 +1,4 @@
-# Connecting to Power
-
-Initial Setup:
+# Initial Setup:
 When connecting FILIF to power for the first time the goal is to establish communications between the GSE named HCHO and the FILIF "Flight" computer . The following is adapted from Norton's Formaldehyde Field Network Configuration instructions.
 1. Setup Chrome Remote Desktop on the HCHO GSE
 ## It might just come up online. 
