@@ -7,7 +7,8 @@ When connecting FILIF to power for the first time the goal is to establish commu
 2. Does HCHO GSE show up as being online? 
 * If not: Scroll down to 'This device' and follow instructions
 3. Setup keyboard and display to discover CH2O FILIF IP address
-* Connect HDMI cable to display - Use the Meerstetter port
+* Connect HDMI cable to the external monitor
+* Connect the keyboard to the Meerstetter USB port - Remember to plug the Meerstetter back in once you're done!
 * Connect the Ethernet to the container network
 4. Ensure that the pump and UPS (uninterruptible power supply) are on separate circuits
 5. Turn on the UPS. Let it cycle on. Verify that the red LED on the back of the UPS is **not** lit
@@ -33,7 +34,7 @@ NOTE: The computer can take several minutes to boot, so be REALLY patient.
 
 ![Fiber Amp](https://github.com/nthallen/keutsch-hcho/assets/40208639/13b743c3-9523-4cbd-92cf-9780cfb3cce3)
 
-The Meerstetter TECs controlling the crystal temperatures in the Bulk Mixer come on with the UPS.
+The Meerstetter TECs controlling the crystal temperatures in the Bulk Mixer come on with the UPS. Verify that the Meerstetter USB cable is plugged in to the AuxBox.
 
 Once the Fiber Amp is enabled 353 nm light will be evident. 
 
