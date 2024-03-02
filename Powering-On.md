@@ -7,10 +7,14 @@ It might just come up online.
 * If not: Go to Chrome Remote Desktop 
 * Select 'Access my computer'
 * Log in as keutschgroupharvard
-## Does HCHO GSE show up as being online? 
+
+
+Does HCHO GSE show up as being online? 
 * If not, scroll down to 'This device' and follow instructions
 2. Setup keyboard and display to discover CH2O FILIF IP address
-## Connect HDMI cable to display
+
+
+Connect HDMI cable to display
 * Unplug the Meerstetter USB cable from the back of the Aux Box and plug in the keyboard
 * Connect the Ethernet to the container network
 3. Ensure that the pump and UPS (uninterruptible power supply) are on separate circuits
