@@ -21,7 +21,7 @@ NOTE: The computer can take several minutes to boot, so be REALLY patient.
 
 7. Now you are ready to login and find the CH2O IP address following the remainder of Norton's configuration instructions
 
-Powering Up & Running the Algo:
+Powering Up the FILIF Instrument & Laser Systerm:
 1. Ensure that the pump and UPS (uninterruptible power supply) are on separate circuits
 2. Turn on the UPS. Let it cycle on. Verify that the red LED on the back of the UPS is **not** lit
 NOTE: The UPS will sound an alarm because the battery is dead. Do you best to ignore this. After many excruciating hours it will shut off.
@@ -41,6 +41,8 @@ NOTE: The computer can take several minutes to boot, so be REALLY patient.
 The Meerstetter TECs controlling the crystal temperatures in the Bulk Mixer come on with the UPS. Verify that the Meerstetter USB cable is plugged in to the AuxBox.
 
 Once the Fiber Amp is enabled 353 nm light will be evident. 
+
+NOTE: It's recommended that the cover be ON during this process. Only take the cover off if the laser does not appear to be working!
 
 ![353 nm](https://github.com/nthallen/keutsch-hcho/assets/40208639/4d39e81b-c4a0-445a-9711-bd5a797eef88)
 
