@@ -6,15 +6,12 @@ When connecting FILIF to power for the first time the goal is to establish commu
 * Log in as keutschgroupharvard
 2. Does HCHO GSE show up as being online? 
 * If not: Scroll down to 'This device' and follow instructions
-2. Setup keyboard and display to discover CH2O FILIF IP address
-
-
-Connect HDMI cable to display
-* Unplug the Meerstetter USB cable from the back of the Aux Box and plug in the keyboard
+3. Setup keyboard and display to discover CH2O FILIF IP address
+* Connect HDMI cable to display - Use the Meerstetter port
 * Connect the Ethernet to the container network
-3. Ensure that the pump and UPS (uninterruptible power supply) are on separate circuits
-4. Turn on the UPS. Let it cycle on. Verify that the red LED on the back of the UPS is **not** lit
-NOTE: The UPS will sound an alarm because the battery is dead. Do you best to ignore this. After many excruciating hours it will shut off.
+4. Ensure that the pump and UPS (uninterruptible power supply) are on separate circuits
+5. Turn on the UPS. Let it cycle on. Verify that the red LED on the back of the UPS is **not** lit
+NOTE: The UPS will sound an alarm because the battery is dead. Do your best to ignore this. After many excruciating hours it will shut off.
 5. Turn on the Auxiliary Electronics Box (Aux Box) - switch located on the back - This will power on CH2O FILIF
 NOTE: The computer can take several minutes to boot, so be REALLY patient.
 6. Now you are ready to login and find the CH2O IP address following the remainder of Norton's configuration instructions
