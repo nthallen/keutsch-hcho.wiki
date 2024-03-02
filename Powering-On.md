@@ -1,17 +1,17 @@
 # Connecting to Power
 
 Initial Setup:
-When connecting FILIF to power for the first time the goal is to establish communications between the FILIF "Flight" computer named CH2O and the GSE named HCHO. The following is adapted from Norton's Formaldehyde Field Network Configuration instructions.
+When connecting FILIF to power for the first time the goal is to establish communications between the GSE named HCHO and the FILIF "Flight" computer . The following is adapted from Norton's Formaldehyde Field Network Configuration instructions.
 1. Setup Chrome Remote Desktop on the HCHO GSE
-* It might just come up online. 
-* * If not: Go to Chrome Remote Desktop 
-* * Select 'Access my computer'
-* * Log in as keutschgroupharvard
-* Does HCHO GSE show up as being online? If not, scroll down to 'This device' and follow instructions
+It might just come up online. 
+* If not: Go to Chrome Remote Desktop 
+* Select 'Access my computer'
+* Log in as keutschgroupharvard
+Does HCHO GSE show up as being online? If not, scroll down to 'This device' and follow instructions
 2. Setup keyboard and display to discover CH2O FILIF IP address
-* Connect HDMI cable to display
-* * Unplug the Meerstetter USB cable from the back of the Aux Box and plug in the keyboard
-* * Connect the Ethernet to the container network
+Connect HDMI cable to display
+* Unplug the Meerstetter USB cable from the back of the Aux Box and plug in the keyboard
+* Connect the Ethernet to the container network
 3. Ensure that the pump and UPS (uninterruptible power supply) are on separate circuits
 4. Turn on the UPS. Let it cycle on. Verify that the red LED on the back of the UPS is **not** lit
 NOTE: The UPS will sound an alarm because the battery is dead. Do you best to ignore this. After many excruciating hours it will shut off.
