@@ -14,9 +14,11 @@ When connecting FILIF to power for the first time the goal is to establish commu
 5. Turn on the UPS. Let it cycle on. Verify that the red LED on the back of the UPS is **not** lit
 
 NOTE: The UPS will sound an alarm because the battery is dead. Do your best to ignore this. After many excruciating hours it will shut off.
-5. Turn on the Auxiliary Electronics Box (Aux Box) - switch located on the back - This will power on CH2O FILIF
+
+6. Turn on the Auxiliary Electronics Box (Aux Box) - switch located on the back - This will power on CH2O FILIF.
 
 NOTE: The computer can take several minutes to boot, so be REALLY patient.
+
 6. Now you are ready to login and find the CH2O IP address following the remainder of Norton's configuration instructions
 
 Powering Up & Running the Algo:
