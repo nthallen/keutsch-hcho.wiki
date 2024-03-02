@@ -8,11 +8,11 @@ The algorithms that control all aspects of Harvard FILIF can be accessed via Cyg
 
 3) Type `./doit` in order to start the HCHO instrument algorithms. The interface only loads if the electronics box is powered on and you're connected to the same network as the instrument.
 
-![doit](https://github.com/nthallen/keutsch-hcho/assets/40208639/5fa3e18b-7ce2-41e8-b6fd-e1d554726db9)
-
 > Navigating between windows: The keystroke to use when navigating between windows is 'CTRL-A-n' to go forward and 'CTRL-A-p' to go back.
 
-4) To get a graphical interface, start Matlab
+4) To get a graphical interface, start Matlab and type 'rt_hcho'
+
+5) In order to initiate plotting you have to click on CONNECT in the upper left corner
 
 # Quick Start: Data Collection
 
