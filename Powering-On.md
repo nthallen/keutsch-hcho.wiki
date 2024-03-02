@@ -4,7 +4,7 @@ When connecting FILIF to power for the first time the goal is to establish commu
 
 
      It might just come up online. 
-** If not: Go to Chrome Remote Desktop 
+* If not: Go to Chrome Remote Desktop 
 * Select 'Access my computer'
 * Log in as keutschgroupharvard
 
