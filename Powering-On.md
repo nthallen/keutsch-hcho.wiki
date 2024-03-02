@@ -1,9 +1,30 @@
 # Connecting to Power
 
-When connecting FILIF to power:
+Initial Setup:
+When connecting FILIF to power for the first time the goal is to establish communications between the FILIF "Flight" computer named CH2O and the GSE named HCHO. The following is adapted from Norton's Formaldehyde Field Network Configuration instructions.
+1. Setup Chrome Remote Desktop on the HCHO GSE
+* It might just come up online. 
+* * If not: Go to Chrome Remote Desktop 
+* * Select 'Access my computer'
+* * Log in as keutschgroupharvard
+* Does HCHO GSE show up as being online? If not, scroll down to 'This device' and follow instructions
+2. Setup keyboard and display to discover CH2O FILIF IP address
+* Connect HDMI cable to display
+* * Unplug the Meerstetter USB cable from the back of the Aux Box and plug in the keyboard
+* * Connect the Ethernet to the container network
+3. Ensure that the pump and UPS (uninterruptible power supply) are on separate circuits
+4. Turn on the UPS. Let it cycle on. Verify that the red LED on the back of the UPS is **not** lit
+NOTE: The UPS will sound an alarm because the battery is dead. Do you best to ignore this. After many excruciating hours it will shut off.
+5. Turn on the Auxiliary Electronics Box (Aux Box) - switch located on the back - This will power on CH2O FILIF
+NOTE: The computer can take several minutes to boot, so be REALLY patient.
+6. Now you are ready to login and find the CH2O IP address following the remainder of Norton's configuration instructions
+
+Powering Up & Running the Algo:
 1. Ensure that the pump and UPS (uninterruptible power supply) are on separate circuits
 2. Turn on the UPS. Let it cycle on. Verify that the red LED on the back of the UPS is **not** lit
-3. Turn on the Auxiliary Electronics Box (Aux Box) - switch located on the back
+NOTE: The UPS will sound an alarm because the battery is dead. Do you best to ignore this. After many excruciating hours it will shut off.
+3. Turn on the Auxiliary Electronics Box (Aux Box) - switch located on the back - This will power on CH2O FILIF
+NOTE: The computer can take several minutes to boot, so be REALLY patient.
 4. Turn on the 12 V Power Supply - this powers the Thorlabs Laser Controller. Verify that it is set at 12 V.
 5. Turn on the Tholabs Laser Controller - switch located on the back
 6. When ready to turn the laser on, use the touch screen on the front of the controller to turn on the laser TEC and laser
