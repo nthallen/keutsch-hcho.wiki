@@ -1,34 +1,16 @@
-# Connecting to Power
-
-When connecting FILIF to power:
-1. Ensure that the pump and UPS (uninterruptible power supply) are on separate circuits
-2. Check that the red LED on the back of the UPS is **not** lit
-
 # Loading HCHO Interface
 
-The QNX algorithms that control all aspects of Harvard FILIF can be accessed via VMware Workstation Pro installed on the group's formaldehyde laptop (Lenovo Legion Y520-15IKBN; Model Name: 80WK; S/N PF0VWCM0; Manufactured on August 22, 2017 in China). Learning some basic UNIX commands is highly recommended, though you will likely pick them up as you use the instrument more often.
+The algorithms that control all aspects of Harvard FILIF can be accessed via Cygwin installed on the HCHO GSE
 
-(1) Open up VMware Workstation Pro (the icon should be located on the desktop) 
+(1) Open up a Cygwin window
 
-(2) Open the virtual machine (VM) located in Documents >> Virtual Machines called **QNX**.
+(2) Type `cd /home/hcho/`
 
-![VMWare](https://github.com/nthallen/keutsch-hcho/assets/40208639/5d26eabf-12ac-4da3-a7de-537aede9534e)
-
-(3) Power up the VM, wait for it to boot and then login with your QNX credentials provided by Norton Allen
-
-![QNX](https://github.com/nthallen/keutsch-hcho/assets/40208639/a77f7541-5076-41ec-9508-4971148f0829)
-
-(4) In the QNX window, right-click with your mouse on the Desktop and select **Terminal** from the drop-down menu.
-
-(5) The default directory with a new terminal open is your home directory on the network (i.e., /home/USERNAME/). You will need to back up two directory levels (`cd ../..`) and navigate to the **hcho** directory by typing `cd /home/hcho/`
-
-(6) Type `./doit` in order to start the HCHO instrument algorithms and display graphical elements (type `./doit -sa` if you don't want graphics and for the interface to load in one terminal window; see below Pro Tip). The interface only loads if the electronics box is powered on and you're connected to the same network as the instrument.
+(6) Type `./doit` in order to start the HCHO instrument algorithms. The interface only loads if the electronics box is powered on and you're connected to the same network as the instrument.
 
 ![doit](https://github.com/nthallen/keutsch-hcho/assets/40208639/5fa3e18b-7ce2-41e8-b6fd-e1d554726db9)
 
-> Pro Tip: Since moving the mouse cursor around the screen is sketchy when accessing QNX over TeamViewer or Chrome Remote Desktop, you are encouraged to type `./doit -sa` since it doesn't require a mouse cursor to move the windows around (since only one window loads). If you are troubleshooting FILIF or setting FILIF up in a new location, then having the graphics load is great for troubleshooting purposes. In that case, simply type `./doit`. 
-
-> Navigating between windows with `./doit -sa`: The keystroke to use when wishing to navigate between windows in non-graphical mode is 'CTRL-A-n' to go forward and 'CTRL-A-p' to go back.
+> Navigating between windows: The keystroke to use when navigating between windows is 'CTRL-A-n' to go forward and 'CTRL-A-p' to go back.
 
 # Quick Start: Data Collection
 
@@ -56,15 +38,7 @@ To stop data collection and process the data, please issue the following command
 
 `$ reduce` should be issued at the command prompt to start the save process between the onboard instrument computer and the laptop. 
 
-After typing reduce, you then select which folder you wish to save the data by typing one of the options mentioned. The two most popular options I've used have been **data** and **junk**, but you can also be fancy and save data in flight, preflight, and calibration. After pressing enter, the reduce algorithm will then ask you to enter a description of the run. Type in whatever text will help you remember what the file contains! Since you will likely collect many data runs, skipping over this step is ill-advised! After you have typed in a description, press enter and then add a period before pressing enter again. The data is now being copied from the FILIF onboard computer and hard drive to the virtual machine on your laptop. This process can take several tens of minutes if you have a large file!
-
-Now you need to move data from the QNX virtual machine to the Windows partition so that we can process the data with our Matlab script! To do this, open a Cygwin terminal on the Windows partition and navigate to the Data/HCHO directory on the D drive (`cd d:/Data/HCHO`). Next type in the following command:
-
-`$ ./getrun data RUN_DATE` where RUN_DATE corresponds to the folder name assigned to your data from the reduce algo on QNX (in the form YYMMDD.n where n is an integer starting at 1). Replace data with junk (or other directory name) if you told the reduce algo to save the data in another directory. Finally, you need to type:
-
-`$ matlab startup.m` which is a Matlab script that will convert the downloaded CSV files containing raw data into .mat files that will be processed by our [Matlab workup script](https://github.com/nthallen/keutsch-hcho/wiki/Matlab-Workup-Script).  
-
-
+After typing reduce, you then select which folder you wish to save the data by typing one of the options mentioned. The two most popular options I've used have been **data** and **junk**, but you can also be fancy and save data in flight, preflight, and calibration. After pressing enter, the reduce algorithm will then ask you to enter a description of the run. Type in whatever text will help you remember what the file contains! Since you will likely collect many data runs, skipping over this step is ill-advised! After you have typed in a description, press enter and then add a period before pressing enter again. The data is now being copied from the FILIF onboard computer and hard drive to the GSE. This process can take several tens of minutes if you have a large file!
 
 
 
