@@ -13,7 +13,7 @@ To initiate Shutdown from the Cygwin window on the GSE type
 This sequence will advance the run to a final scan, stop the chopping, and then quit the algorithm. The instrument operation screens will close and you will be returned to the Cygwin terminal screen.
 
 ## Data Handling Step 1 - REDUCE
-REDUCE copies the data from the FILIF instrument computer (CH2O) to the laptop (HCHO) and converts the raw files into *.csv files.
+REDUCE copies the raw data from the FILIF instrument computer (CH2O) to the GSE (HCHO) and converts the raw data into *.csv files.
 `$ reduce` should be issued at the command prompt.  
 
 If needed, you can specify the run you want to save with a `$ reduce YYMMDD.X`
