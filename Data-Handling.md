@@ -1,6 +1,6 @@
 # Stopping Data Collection and Saving Data
 
-# Note: If you want to return to the Cygwin terminal screen WITHOUT stopping data collection, type `> exit` in the command window. You can restart the instrument operation screens with a `./doit`
+###  Note: If you want to return to the Cygwin terminal screen WITHOUT stopping data collection, type `> exit` in the command window. You can restart the instrument operation screens with a `./doit`
 
 # Quitting the HCHO Instrument Operation Interface
 > If necessary, remember to turn off any flows through the AUX box, and turn Valve 1 off. 
