@@ -26,5 +26,5 @@ Assuming that all electronics and the laser are powered up and the pump is runni
 
 > A note about data collection: The algorithm runs on the onboard computer on the HCHO instrument. Raw data is also saved onboard the HCHO instrument. This is immensely helpful since it means the Lenovo laptop can be disconnected from the network (or turned off) and the HCHO instrument will still be collecting data with the settings that you last applied. True story from a study at MIT: Since the Lenovo laptop randomly turns off or updates itself, this feature has meant we were still collecting data in the background!
 
-# Stopping Data Collection and Saving Data
+# Proceed to [Stopping Data Collection and Saving Data](https://github.com/nthallen/keutsch-hcho/wiki/Data-Handling)
 
