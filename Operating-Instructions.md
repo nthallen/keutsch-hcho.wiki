@@ -28,19 +28,3 @@ Assuming that all electronics and the laser are powered up and the pump is runni
 
 # Stopping Data Collection and Saving Data
 
-To stop data collection and process the data, please issue the following commands:
-
-`> swStat chop stop` should be issued first and should not be issued while a full spectral scan is being run (rather wait for the algorithm to do one complete cycle of online and offline sampling before issuing the command as the workup script doesn't like it when the file ends on a scan).
-
-> If necessary, remember to turn off any flows from the calibration box, and turn Valve 1 off. You don't want to accidentally waste your calibrated HCHO gas cylinder standard if it's connected!
-
-`> quit` will quit out of the interface, stop data from being saved, and return you back to the terminal screen.
-
-> If you want to return to the terminal screen WITHOUT stopping data collection, then you should type `> exit` in the command window.
-
-`$ reduce` should be issued at the command prompt to start the save process between the onboard instrument computer and the laptop. 
-
-After typing reduce, you then select which folder you wish to save the data by typing one of the options mentioned. The two most popular options I've used have been **data** and **junk**, but you can also be fancy and save data in flight, preflight, and calibration. After pressing enter, the reduce algorithm will then ask you to enter a description of the run. Type in whatever text will help you remember what the file contains! Since you will likely collect many data runs, skipping over this step is ill-advised! After you have typed in a description, press enter and then add a period before pressing enter again. The data is now being copied from the FILIF onboard computer and hard drive to the GSE. This process can take several tens of minutes if you have a large file!
-
-
-
