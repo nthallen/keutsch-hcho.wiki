@@ -3,14 +3,14 @@
 ####  Note: If you want to return to the Cygwin terminal screen WITHOUT stopping data collection, type `> exit` in the command window. You can restart the instrument operation screens with a `$ ./doit`
 
 # Quitting the HCHO Instrument Operation Interface
-> If necessary, remember to turn off any flows through the AUX box, and turn Valve 1 off. 
-> Close the zero and calibration gas cylinders as well. You don't want to accidentally waste your calibrated HCHO gas cylinder standard if it's connected!
+> #### If necessary, remember to turn off any flows through the AUX box, and turn Valve 1 off. 
+> #### Close the zero and calibration gas cylinders as well. You don't want to accidentally waste your calibrated HCHO gas cylinder standard if it's connected!
 
-To initiate Shutdown from the Cygwin window on the GSE
+To initiate Shutdown from the Cygwin window on the GSE type
 `> swStat Shutdown` 
 `> swStat Timewarp` 
 
-This sequence will advance to run a final scan, stop the chopping, and then quit the algorithm. The instrument operation screens will close and you will be returned to the Cygwin terminal screen.
+This sequence will advance the run to a final scan, stop the chopping, and then quit the algorithm. The instrument operation screens will close and you will be returned to the Cygwin terminal screen.
 
 # Data Handling Step 1 - REDUCE
 REDUCE copies the data from the FILIF instrument computer (CH2O) to the laptop (HCHO) and converts the raw files into *.csv files.
