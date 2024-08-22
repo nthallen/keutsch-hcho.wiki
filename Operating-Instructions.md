@@ -4,7 +4,7 @@ The algorithms that control all aspects of Harvard FILIF can be accessed via Cyg
 
 1) Open up a Cygwin window
 
-2) Type `cd /home/hcho/`
+2) Type `cd /home/CH2O/`
 
 3) Type `./doit` in order to start the HCHO instrument algorithms. The interface only loads if the electronics box is powered on and you're connected to the same network as the instrument.
 
