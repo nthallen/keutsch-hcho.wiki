@@ -16,7 +16,7 @@ The algorithms that control all aspects of Harvard FILIF can be accessed via Cyg
 
 # Quick Start: Automated Data Collection
 
-As of now, the ./doit command will initiate FILIF instrument operations and automatically issue the three commands listed below. 
+As of March 2024, the ./doit command will initiate standard FILIF instrument operations and automatically issue the three commands listed below. 
 
 # Quick Start: Manual Data Collection
 
