@@ -14,7 +14,11 @@ The algorithms that control all aspects of Harvard FILIF can be accessed via Cyg
 
 5) In order to initiate plotting you have to click on CONNECT in the upper left corner
 
-# Quick Start: Data Collection
+# Quick Start: Automated Data Collection
+
+As of now, the ./doit command will initiate FILIF instrument operations and automatically issue the three commands listed below. 
+
+# Quick Start: Manual Data Collection
 
 Assuming that all electronics and the laser are powered up and the pump is running, the following commands should be issued to start data collection. This command sequence also assumes that the scan range is already defined (such as scan start, scan stop, and step size) as well as the offline position relative to online (offline delta), the dither step, and the number of points collected at the online and offline position.
 
