@@ -22,14 +22,21 @@ As with instrument operation, all the following commands must be executed in the
 
 REDUCE invokes `saverun` to move all the current log file into a new dated run directory on the FILIF onboard computer.
 Reduce then copies the raw data from the FILIF instrument computer (CH2O) to the GSE (HCHO) and converts the raw data into *.csv files.
-`$ reduce` should be issued at the command prompt. If you need to process or reprocess a run that was created by an earlier invocation
-of `reduce` or `saverun`, you can specify the run you want to process with `$ reduce YYMMDD.X`.
+
+`$ reduce`
+
+Reduce should be issued at the command prompt. If you need to process or reprocess a run that was created by an earlier invocation
+of `reduce` or `saverun`, you can specify the run you want to process with:
+
+`$ reduce YYMMDD.X`
 
 Reduce will prompt you to select the folder where you wish to save the data, e.g., **data**, **junk**, or **cal**. Other options include flight, and preflt. After pressing enter, the reduce algorithm will prompt you to enter a description of the run. Type in whatever text will help you remember what the file contains! Since you will likely collect many data runs, skipping over this step is ill-advised! After you have typed in a description, press enter and then add a period before pressing enter again. The data is now being copied from the FILIF onboard computer and hard drive to the GSE. This process can take several tens of minutes if you have a large file!
 
 ## Data Handling Step 2 - GETRUN
 GETRUN invokes MATLAB to convert the data from *.csv to *.mat and saves the processed data in the C:/Cygwin64/home/CH2O/MAT directory
-on the GSE (HCHO). `$ getrun YYMMDD.X` should be issued at the command prompt.
+on the GSE (HCHO). GETRUN should be issued at the command prompt:
+
+`$ getrun YYMMDD.X`
 
 Note: The location of the MAT directory here can be changed in order to apply some rational organization to the list of runs. This is particularly helpful when the runs span multiple field campaigns. The MATLAB command to make this change is
 
