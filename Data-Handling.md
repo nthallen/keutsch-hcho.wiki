@@ -5,7 +5,9 @@
 ## Quitting the HCHO Instrument Operation Interface
 
 To stop operations from the Cygwin window on the GSE type
+
 `> swStat pressure control idle` 
+
 `> swStat chop stop` 
 
 > #### If running calibrations, remember to turn off any flows through the AUX box, and turn Valve 1 off. 
