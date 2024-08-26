@@ -6,9 +6,13 @@
 
 To stop operations from the Cygwin window on the GSE type
 
-`> swStat pressure control idle` 
+`> swStat pressure control idle`
 
-`> swStat chop stop` 
+`> swStat Full Shutdown`
+
+`> swStat Time Warp`
+
+Full Shutdown will nominally wait until the current 30-minute chopping period is complete, then initiate a final laser scan before suspending chopping and shutting down data acquisition. The Time Warp command will cause it to jump immediately to the scan.
 
 > #### If running calibrations, remember to turn off any flows through the AUX box, and turn Valve 1 off. 
 > #### Close the zero and calibration gas cylinders as well. You don't want to accidentally waste your calibrated HCHO gas cylinder standard if it's connected!
