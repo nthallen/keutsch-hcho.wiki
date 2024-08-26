@@ -10,9 +10,9 @@ The algorithms that control all aspects of Harvard FILIF can be accessed via Cyg
 
 > Navigating between windows: The keystroke to use when navigating between windows is 'CTRL-A-n' to go forward and 'CTRL-A-p' to go back.
 
-4) To get a graphical interface, start Matlab and type 'rt_hcho'
+4) To get a graphical interface, start Matlab and type `rt_hcho`
 
-5) In order to initiate plotting you have to click on CONNECT in the upper left corner
+5) In order to initiate plotting you have to click on DFS -> CONNECT in the upper left corner
 
 # Quick Start: Automated Data Collection
 
