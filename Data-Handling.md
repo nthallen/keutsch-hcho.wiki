@@ -18,7 +18,7 @@ Full Shutdown will nominally wait until the current 30-minute chopping period is
 > #### Close the zero and calibration gas cylinders as well. You don't want to accidentally waste your calibrated HCHO gas cylinder standard if it's connected!
 
 ## Data Handling Step 1 - REDUCE
-As with instrument operation, all the following commands must be executed in the /home/CH2O directory.
+As with instrument operation, all the following commands must be executed in the `/home/CH2O` directory.
 
 REDUCE invokes `saverun` to move all the current log file into a new dated run directory on the FILIF onboard computer.
 Reduce then copies the raw data from the FILIF instrument computer (CH2O) to the GSE (HCHO) and converts the raw data into *.csv files.
